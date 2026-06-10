@@ -1,0 +1,12 @@
+.git
+__pycache__
+*.pyc
+*.pyo
+*.db
+.venv
+venv
+Lib/
+Include/
+Scripts/
+pyvenv.cfg
+db.sqlite3
